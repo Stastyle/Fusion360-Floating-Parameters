@@ -91,4 +91,4 @@ See [KNOWN_ISSUES.md](KNOWN_ISSUES.md).
 
 ## License
 
-Licensed under the MIT License (same as upstream). See upstream repository for full license text.
+Licensed under the [MIT License](LICENSE), the same license the original ParamEdit is published under.
